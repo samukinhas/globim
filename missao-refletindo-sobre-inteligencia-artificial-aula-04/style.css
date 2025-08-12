@@ -1,0 +1,56 @@
+:root{
+  --cor-fundo: #2b1b0e; /* marrom escuro */
+  --cor-principal: #3e2716; /* marrom médio */
+  --cor-secundaria: #6e4b2a; /* marrom claro */
+  --cor-destaque: #d4af37; /* dourado */
+  --cor-texto: #f5e6c5; /* pergaminho claro */
+}
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: 'Garamond', serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.caixa-principal{
+  background-color: var(--cor-principal);
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+  padding: 20px;
+  border: 4px solid var(--cor-destaque);
+  border-radius: 10px;
+  box-shadow: 0px 0px 20px rgba(0,0,0,0.6);
+}
+
+h1{
+  color: var(--cor-destaque);
+  font-size: 1.8em;
+}
+
+button {
+  background-color: var(--cor-secundaria);
+  color: var(--cor-texto);
+  border: 2px solid var(--cor-destaque);
+  border-radius: 10px;
+  padding: 12px;
+  margin: 5px;
+  font-size: 1em;
+  font-family: 'Garamond', serif;
+  transition: background-color 0.3s, transform 0.2s;
+  cursor: pointer;
+}
+
+button:hover{
+  background-color: var(--cor-destaque);
+  color: var(--cor-principal);
+  transform: scale(1.05);
+}
+
+.caixa-resultado {
+  margin-top: 20px;
+}
